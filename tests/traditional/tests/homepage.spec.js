@@ -73,6 +73,7 @@ test.describe('Homepage', () => {
     // Should show only keyboard product
     const productCards = page.locator('.product-card');
     await expect(productCards).toHaveCount(1);
+    await expect(page.locator('.product-info h3')).toContainText('Keyboard');
   });
 
   test('should filter products by category', async ({ page }) => {
@@ -105,3 +106,4 @@ test.describe('Homepage', () => {
   });
 
 });
+  
